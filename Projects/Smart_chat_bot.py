@@ -36,6 +36,7 @@ while True:
     ques=input("Type your Query: ")
     reply=getResponseBot(ques)
     if(ques=='bye'):
+        time.sleep(1)
         print("BOT:chat is closed");
         break;
     else:
